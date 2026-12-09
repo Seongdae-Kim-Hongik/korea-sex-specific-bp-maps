@@ -1,4 +1,4 @@
-# Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea, 2019–2024
+# Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea
 
 Analysis code for a district-level (229 si-gun-gu, 2019–2024) Bayesian spatio-temporal study comparing the maps of screening-measured elevated blood pressure (systolic ≥130 or diastolic ≥85 mmHg) in men and women and the association of area characteristics with each.
 
@@ -74,7 +74,7 @@ Version checks: `python3 --version`, `R --version`, `R -e 'packageVersion("INLA"
 Newer INLA may shift DIC/WAIC a few points without changing any IRR.
 
 ## How to cite
-Kim S. Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea, 2019–2024 (version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25000493
+Kim S. Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea (version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25000493
 
 The DOI above always resolves to the latest version; version-specific DOIs are listed on the Zenodo record. See also `CITATION.cff`.
 
