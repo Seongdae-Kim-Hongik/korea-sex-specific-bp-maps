@@ -1,6 +1,6 @@
 # District mapping used to aggregate yearbook rows to the 229-district frame.
 # Executed inside 01_build_outcome.py (expects pd, N, H in scope).
-K=pd.read_csv(f'{H}/02_경계/DB_229코드.csv',dtype=str);K['key']=K.key.map(N);cd=K.set_index('key').sigungu_cd.to_dict()
+K=pd.read_csv(f'{H}/district_codes_229.csv',dtype=str);K=K.rename(columns={c:'region_group' for c in K if c.endswith('_region')});K['key']=K.key.map(N);cd=K.set_index('key').sigungu_cd.to_dict()
 SH={'서울':'서울시','부산':'부산시','대구':'대구시','인천':'인천시','광주':'광주시','대전':'대전시','울산':'울산시','경기':'경기도','강원':'강원도','충북':'충청북도','충남':'충청남도','전북':'전라북도','전남':'전라남도','경북':'경상북도','경남':'경상남도','제주':'제주도','세종':'세종시'}
 CITY=['고양시','성남시','수원시','안산시','안양시','용인시','부천시','청주시','천안시','전주시','포항시','창원시','화성시']
 OLD={'경기도|여주군':'경기도|여주시','충청남도|당진군':'충청남도|당진시','인천시|남구':'인천시|미추홀구','경상북도|군위군':'대구시|군위군','충청북도|청원군':'충청북도|청주시','충청남도|연기군':'세종시|세종시'}

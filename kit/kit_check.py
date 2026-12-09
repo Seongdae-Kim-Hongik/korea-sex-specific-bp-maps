@@ -1,3 +1,5 @@
+# kit_check.py - check fitted outputs against the frozen model list, signatures and hashes. Prints no coefficients or WAIC.
+# Usage: python3 -I kit/kit_check.py <project root> shape | freeze <number of hyperparameters> | complete
 # 확인: python3 -I kit_check.py <project folder> shape|freeze <초모수 수>|complete   계수·WAIC는 출력하지 않는다(고정효과는 유한한지만 확인).
 #  shape: 실제 첫 적합의 행 수·초모수 이름과 예상값을 보여 준다.  freeze: 눈으로 확인한 초모수 수를 적으면 고정한다.  complete: 전체를 확인한다.
 import sys, os; sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

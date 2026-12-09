@@ -1,0 +1,22 @@
+{
+  "title": "Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea, 2019–2024",
+  "upload_type": "software",
+  "version": "1.0.1",
+  "creators": [
+    {
+      "name": "Kim, Seongdae",
+      "affiliation": "SNU College, Seoul National University",
+      "orcid": "0000-0002-1525-0091"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["blood pressure", "sex differences", "small-area analysis", "Bayesian spatial model", "R-INLA", "Republic of Korea"],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Seongdae-Kim-Hongik/korea-sex-specific-bp-maps/tree/v1.0.1",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "description": "Analysis code (Python and R-INLA) for the study \"Do men and women share the same map of elevated blood pressure? District screening data from South Korea, 2019–2024\": a district-level Bayesian spatio-temporal comparison of screening-measured elevated blood pressure (systolic >=130 or diastolic >=85 mmHg) in men and women across 229 districts of South Korea. Code only: no raw data, processed panels, boundary files, adjacency graphs or results are included. All inputs are public (National Health Insurance Service screening yearbook and Statistics Korea); the README gives the run order, software versions and how to rebuild the adjacency graph from public boundaries."
+}

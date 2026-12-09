@@ -1,3 +1,5 @@
+# kit_drive.py - run kit_fit.R once per model, one R process at a time (single-thread INLA). Runs once per stage; lock folders are kept.
+# Usage: python3 -I kit/kit_drive.py <project root> first|all   Exit codes: see DICTIONARY.md
 # 실행기: python3 -I kit_drive.py <project folder> first|all   한 번만 실행된다(잠금 폴더를 지우지 않음). 모형마다 R을 하나씩 차례로 띄운다.
 #  종료 코드: 0 정상, 90 이미 실행함, 91 입력·기록 문제, 92 모형 실패, 93 설정, 94 결과 폴더, 95 해시, 96 R 수·부하·디스크, 97 확인 실패, 98 허용 없음, 99 R이 비정상 종료
 import sys, os; sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -31,7 +33,7 @@ def gate(i):
     if C["mock"]: return
     for k in range(361):
         nr, mine, ld, gb = status()
-        if mine: end(96, "이 호의 다른 R이 실행 중")
+        if mine: end(96, "이 프로젝트의 다른 R이 실행 중")
         if gb < 12: end(96, "남은 디스크 %.1fGB" % gb)
         if nr + 1 < 7 and ld < 14: return   # 59번 규칙: 이 R을 더해 전체 R 7개 미만, 1분 부하 14 미만. 모형마다 확인
         if k == 0: say("기다림 %s: R %d개, 부하 %.1f" % (i, nr, ld))

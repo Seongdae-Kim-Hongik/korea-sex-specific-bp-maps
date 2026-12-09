@@ -1,3 +1,5 @@
+# kit_fit.R - fit one model with R-INLA (called only by kit_drive.py): Rscript --vanilla kit/kit_fit.R <project root> <model id> <run token>
+# Writes results to 결과/<model id>/ (results/). Exit codes: see DICTIONARY.md
 # 모형 하나를 적합한다. kit_drive.py만 부른다: Rscript --vanilla kit_fit.R <project folder> <모형 id> <실행 표>
 #  종료 코드: 0 성공, 20 비교용 우도 실패(기록하고 계속), 92 그 밖의 모형 실패, 91 입력·행·해시·스레드·모드 기록 문제(비교용 우도도 멈춤)
 #  계수·WAIC·적합값은 출력하지 않는다. 설정이나 근사를 바꿔 다시 적합하지 않는다. INLA safe=TRUE는 그대로 둔다.

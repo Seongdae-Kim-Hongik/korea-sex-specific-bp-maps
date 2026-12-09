@@ -6,3 +6,10 @@ results/
 !spec/models.csv
 __pycache__/
 .DS_Store
+*.graph
+kit/area_map_229.csv
+figures/
+목록/
+기록/
+요약/
+00_SHA256_*.txt

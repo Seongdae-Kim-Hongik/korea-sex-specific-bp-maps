@@ -1,3 +1,5 @@
+# kit_summary.py - after a passing 'complete' check, write coefficient, robustness-count, fit and CPO/PIT tables to 요약/ (summary/). Runs once.
+# Usage: python3 -I kit/kit_summary.py <project root>
 # 집계: python3 -I kit_summary.py <project folder>   완료 확인이 맞고 허용(summary)이 있을 때 한 번만. 값은 출력하지 않고 요약/에 저장한다.
 #  반올림하지 않은 로그 계수로 판정하고 개수는 정수로 비교한다. 분모는 적합 전에 고정한 값이다. IRR도 반올림하지 않는다.
 import sys, os; sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

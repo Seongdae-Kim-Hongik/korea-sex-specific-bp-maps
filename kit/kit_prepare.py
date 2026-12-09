@@ -1,3 +1,5 @@
+# kit_prepare.py - freeze the model list, input signatures and group denominators before fitting and write the SHA-256 list. Fits nothing.
+# Usage: python3 -I kit/kit_prepare.py <project root>   (Korean messages and folder names: see DICTIONARY.md)
 # 적합 전 고정: python3 -I kit_prepare.py <project folder>   목록·서명·분모를 고정하고 해시 목록을 만든다. 적합하지 않는다.
 import sys, os; sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit_common import *

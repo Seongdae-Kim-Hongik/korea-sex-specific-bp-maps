@@ -1,3 +1,4 @@
+# kit_common.py - shared helpers: read config and model list, build INLA formulas, input signatures, hashes and integer decision rules. Standard library only; never edits data.
 # 공통 실행 키트: 설정·목록 읽기, 식 만들기, 입력 서명. 표준 라이브러리만 쓴다. 자료를 바꾸거나 채우지 않는다.
 import csv, hashlib, json, math, os, re, sys
 KIT = os.path.dirname(os.path.abspath(__file__))

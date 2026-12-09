@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea, 2019–2024"
+version: 1.0.1
+doi: 10.5281/zenodo.25000493
+license: MIT
+repository-code: "https://github.com/Seongdae-Kim-Hongik/korea-sex-specific-bp-maps"
+authors:
+  - family-names: Kim
+    given-names: Seongdae
+    affiliation: "SNU College, Seoul National University"
+    orcid: "https://orcid.org/0000-0002-1525-0091"
