@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea"
-version: 1.0.1
+version: 1.0.2
 doi: 10.5281/zenodo.25000493
 license: MIT
 repository-code: "https://github.com/Seongdae-Kim-Hongik/korea-sex-specific-bp-maps"

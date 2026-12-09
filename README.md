@@ -13,8 +13,17 @@ This repository contains **code only**. No raw data, processed panels, boundary 
 - `code/04_descriptive_sex.py` – male/female standardised ratios, Spearman correlation, quintile cross-tabulation, top-20% overlap.
 - `code/05_figures.R` – maps and coefficient plot.
 - `kit/` – fitting kit: `kit_prepare.py` (freezes inputs), `kit_drive.py` (runs `kit_fit.R` once per model with R-INLA), `kit_check.py`, `kit_summary.py`, shared helpers `kit_common.py` and Knorr-Held constraints `kit_kh.R`.
-- `spec/models.csv`, `spec/config.json` – the pre-specified model list (58 models) and kit configuration used for the published analysis.
+- `spec/models.csv`, `spec/config.json` – the model list (58 models) and kit configuration used for the published analysis.
 - `DICTIONARY.md` – English data dictionary for Korean labels, messages, folder and file names, and the output map.
+
+## Repository layout and analysis stages
+| Folder | Stage of the analysis | Files |
+|---|---|---|
+| `code/` | Input preparation and description: adjacency graph, outcome and expected counts, covariate checks, analysis panel and model list, descriptive comparison of men and women, figures | `00_build_graph.R`, `01_build_outcome.py`, `region_map_snippet.py`, `02_covariates.py`, `03_spec_to_kit.py`, `04_descriptive_sex.py`, `05_figures.R` |
+| `kit/` | Model fitting and tabulation: freezing inputs, fitting each model with R-INLA, checking every fit, summary tables | `kit_prepare.py`, `kit_drive.py`, `kit_fit.R`, `kit_kh.R`, `kit_check.py`, `kit_summary.py`, `kit_common.py` |
+| `spec/` | Analysis specification read by the kit: model list and configuration (main model, variables, robustness criteria, group denominators) | `models.csv`, `config.json` |
+
+The scripts in `code/` are the analysis scripts used for the paper, adapted to the `data/` layout below (input and output paths, a few column and file names, English comments and notes). `spec/models.csv` is byte-identical to the model list used for the paper; `spec/config.json` differs from the paper's configuration only in the project label field.
 
 ## Data sources (public, not redistributed)
 - National Health Insurance Service, National Health Screening Statistical Yearbook: district × sex metabolic syndrome risk factor table and national sex × age tables (KOSIS DT_35007_N137, N138, N139).
@@ -74,7 +83,7 @@ Version checks: `python3 --version`, `R --version`, `R -e 'packageVersion("INLA"
 Newer INLA may shift DIC/WAIC a few points without changing any IRR.
 
 ## How to cite
-Kim S. Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea (version 1.0.1). Zenodo. https://doi.org/10.5281/zenodo.25000493
+Kim S. Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea (version 1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25000493
 
 The DOI above always resolves to the latest version; version-specific DOIs are listed on the Zenodo record. See also `CITATION.cff`.
 
