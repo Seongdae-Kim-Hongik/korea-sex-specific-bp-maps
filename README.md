@@ -46,7 +46,7 @@ data/boundary/final.shp                     boundary file (or set ST_SHP)
 The SHA-256 prefixes asserted in the scripts identify the exact input files used for the paper; remove an assert if you use a newer download.
 
 ## Adjacency graph
-The adjacency graph is not distributed. `code/00_build_graph.R` rebuilds it: two districts are neighbours if their polygons intersect (`sf::st_intersects`), and each district without a neighbour (the island districts Ongjin, Wando, Jindo, Geoje, Namhae and Ulleung) is linked to the district with the nearest centroid. Node *i* is row *i* of the boundary file sorted by `sigungu_cd`. The result has 229 nodes, 593 edges and one connected component; the graph used in the paper has SHA-256 `8eaecb43a32c724b6a3e8713572fc89e562f4dcc22200552ce5085497dd5edef`.
+The adjacency graph is not distributed. `code/00_build_graph.R` rebuilds it: two districts are neighbours if their polygons intersect (`sf::st_intersects`), and each district without a neighbour (the island districts Ongjin, Wando, Jindo, Geoje, Namhae and Ulleung) is linked to the district with the nearest centroid. Node *i* is row *i* of the boundary file sorted by `sigungu_cd`. The result has 229 nodes, 593 edges and two connected components (227 mainland and connected-island districts, and the 2 districts of Jeju Island); the graph used in the paper has SHA-256 `8eaecb43a32c724b6a3e8713572fc89e562f4dcc22200552ce5085497dd5edef`.
 
 ## Run order (from the project root)
 ```sh
@@ -83,7 +83,7 @@ Version checks: `python3 --version`, `R --version`, `R -e 'packageVersion("INLA"
 Newer INLA may shift DIC/WAIC a few points without changing any IRR.
 
 ## How to cite
-Kim S. Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea (version 1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25000493
+Kim S. Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea (version 1.0.3). Zenodo. https://doi.org/10.5281/zenodo.25000493
 
 The DOI above always resolves to the latest version; version-specific DOIs are listed on the Zenodo record. See also `CITATION.cff`.
 

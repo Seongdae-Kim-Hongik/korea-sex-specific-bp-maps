@@ -1,7 +1,7 @@
 {
   "title": "Code for: Do men and women share the same map of elevated blood pressure? District screening data from South Korea",
   "upload_type": "software",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "creators": [
     {
       "name": "Kim, Seongdae",
@@ -13,7 +13,7 @@
   "keywords": ["blood pressure", "sex differences", "small-area analysis", "Bayesian spatial model", "R-INLA", "Republic of Korea"],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/Seongdae-Kim-Hongik/korea-sex-specific-bp-maps/tree/v1.0.2",
+      "identifier": "https://github.com/Seongdae-Kim-Hongik/korea-sex-specific-bp-maps/tree/v1.0.3",
       "relation": "isSupplementTo",
       "resource_type": "software"
     }
